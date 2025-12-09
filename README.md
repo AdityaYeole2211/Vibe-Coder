@@ -186,6 +186,22 @@ Asking Follow-Up Questions
 "Now update the code to add dark theme toggle"
 ```
 
+### Sample :
+
+Instruction : 
+
+![Project Structure](images/Inst-1.jpg)
+
+Tool Calling Example : 
+
+![Project Structure](images/tool-call.jpg)
+
+Sample App generated : 
+
+![Project Structure](images/todo-sample.jpg)
+
+
+
 ### Extending the Project : 
 
 You can easily extend the system by:
