@@ -1,0 +1,88 @@
+# ----------------------------
+# Python cache and artifacts
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.log
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# ----------------------------
+# Environment variables
+# ----------------------------
+.env
+*.env
+.env.*
+
+# ----------------------------
+# OS-specific files
+# ----------------------------
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ----------------------------
+# IDE / Editor / Workspace files
+# ----------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ----------------------------
+# Audio / temp files (voice input, recordings)
+# ----------------------------
+*.wav
+*.mp3
+*.flac
+*.m4a
+temp_audio/
+recordings/
+
+# ----------------------------
+# Logs and runtime state
+# ----------------------------
+logs/
+*.log
+*.out
+*.tmp
+
+# ----------------------------
+# LangGraph / LLM session artifacts
+# ----------------------------
+state.json
+session.json
+*.cache
+.cache/
+
+# ----------------------------
+# Python build artifacts
+# ----------------------------
+build/
+dist/
+pip-wheel-metadata/
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.bak
+*.swp
